@@ -43,6 +43,9 @@ line (sibling to [kiro-hyprland](../kiro-hyprland/CLAUDE.md)). Public, open-core
   — the file being executable is necessary but not sufficient; mango only runs it if told to.
 - **Select "Kiro Mango" at the login screen, not plain "Mango"** — the latter is upstream
   `mangowm`'s own session entry and has no autostart wired up at all.
+- **mango 0.19.6 renamed config keys** (`borderpx`→`border_px`, `gappih`→`gap_inner_horizontal`, `tagrule`→`tag_rule`, …).
+  Check every config change with `mango -p -c <file>` (rc 0 = clean). `kiro-mango-session` migrates old user configs.
+  mangowm comes from **extra** (above nemesis_repo, which still holds a stale 0.17.3).
 - Validated on a real mangowc boot (picard, real-metal, 2026-07-01) — this is where the missing
   autostart wiring was found. `config.conf` keys + bind syntax against the mango wiki still not
   independently re-verified.

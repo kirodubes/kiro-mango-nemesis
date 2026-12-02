@@ -3,6 +3,16 @@
 All notable changes to **kiro-mango** are documented here.
 Format: one dated entry per day (`YYYY.MM.DD`), newest first.
 
+## 2026.12.02
+
+### Mango starts without the red error bar again
+
+**What Changed.** mango 0.19.6 (Arch extra, 30 November) renamed 16 settings, and Kiro Mango still used the old names, so every login opened a red "error in config.conf" bar at the top of the screen and the borders, gaps, colours and tag layouts fell back to mango's defaults. Found on picard. The settings now use the new names, and the Kiro Mango session renames them once in an existing `~/.config/mango/config.conf`, so users who already have the edition are fixed at their next login without losing their own changes. The original file stays next to it as `config.conf.pre-0.19.6`.
+
+**Technical Details.** Renamed: `borderpx` → `border_px`, `gappih`/`gappiv`/`gappoh`/`gappov` → `gap_inner_horizontal`/`gap_inner_vertical`/`gap_outer_horizontal`/`gap_outer_vertical`, `smartgaps` → `smart_gaps`, `rootcolor`/`bordercolor`/`focuscolor`/`urgentcolor` → `root_color`/`border_color`/`focus_color`/`urgent_color`, `default_mfact` → `default_master_factor`, `default_nmaster` → `default_master_count`, `sloppyfocus` → `sloppy_focus`, `numlockon` → `numlock_on`, `disable_while_typing` → `trackpad_disable_while_typing`, `tagrule` → `tag_rule`. The list comes from `mango -p` (the new config check), which flagged exactly these 16 and nothing else; all bind actions are still valid. `kiro-mango-session` runs an anchored `sed -i.pre-0.19.6` only when an old key is present, so it runs once. `set-theme.sh` rewrites the four colour lines under their new names. Tested on picard: the old config gives `mango -p` rc=1, the migrated one rc=0 and is byte-identical to the new `/etc/skel` file; a second run changes nothing.
+
+**Files Modified.** `etc/skel/.config/mango/config.conf`, `etc/skel/.config/mango/scripts/set-theme.sh`, `usr/bin/kiro-mango-session`, `CLAUDE.md`, `CHANGELOG.md`
+
 ## 2026.11.01
 
 ### The waybar clock follows the system language

@@ -17,4 +17,30 @@
 #   kiro-dwl's kiro-dwl-session).
 #####################################################################
 
+# mango 0.19.6 renamed 16 config keys and shows an error bar for the old
+# ones. Rename them once in the user's config; the original stays as
+# config.conf.pre-0.19.6.
+conf="$HOME/.config/mango/config.conf"
+old='borderpx|gappih|gappiv|gappoh|gappov|smartgaps|rootcolor|bordercolor|focuscolor|urgentcolor|default_mfact|default_nmaster|sloppyfocus|numlockon|disable_while_typing|tagrule'
+if [ -f "$conf" ] && grep -qE "^($old)=" "$conf"; then
+    sed -i.pre-0.19.6 \
+        -e 's/^borderpx=/border_px=/' \
+        -e 's/^gappih=/gap_inner_horizontal=/' \
+        -e 's/^gappiv=/gap_inner_vertical=/' \
+        -e 's/^gappoh=/gap_outer_horizontal=/' \
+        -e 's/^gappov=/gap_outer_vertical=/' \
+        -e 's/^smartgaps=/smart_gaps=/' \
+        -e 's/^rootcolor=/root_color=/' \
+        -e 's/^bordercolor=/border_color=/' \
+        -e 's/^focuscolor=/focus_color=/' \
+        -e 's/^urgentcolor=/urgent_color=/' \
+        -e 's/^default_mfact=/default_master_factor=/' \
+        -e 's/^default_nmaster=/default_master_count=/' \
+        -e 's/^sloppyfocus=/sloppy_focus=/' \
+        -e 's/^numlockon=/numlock_on=/' \
+        -e 's/^disable_while_typing=/trackpad_disable_while_typing=/' \
+        -e 's/^tagrule=/tag_rule=/' \
+        "$conf"
+fi
+
 exec mango -s "$HOME/.config/mango/autostart.sh"

@@ -56,10 +56,10 @@ fi
 # ── mango borders (config.conf, 0xRRGGBBAA) ──────────────────────────────────
 if [ -f "$MANGO_CONF" ]; then
     sed -i \
-        -e "s|^rootcolor=.*|rootcolor=0x${background#\#}ff|" \
-        -e "s|^bordercolor=.*|bordercolor=0x${color8#\#}ff|" \
-        -e "s|^focuscolor=.*|focuscolor=0x${color4#\#}ff|" \
-        -e "s|^urgentcolor=.*|urgentcolor=0x${color1#\#}ff|" \
+        -e "s|^root_color=.*|root_color=0x${background#\#}ff|" \
+        -e "s|^border_color=.*|border_color=0x${color8#\#}ff|" \
+        -e "s|^focus_color=.*|focus_color=0x${color4#\#}ff|" \
+        -e "s|^urgent_color=.*|urgent_color=0x${color1#\#}ff|" \
         "$MANGO_CONF"
 fi
 
