@@ -13,6 +13,9 @@ Format: one dated entry per day (`YYYY.MM.DD`), newest first.
 ### Technical Details
 - `usr/bin/kiro-mango-session` calls `kiro-seed-config .config/mango .config/waybar/config-mango.jsonc` (kiro-system-files, guarded) before `exec mango`.
 
+- Tested on picard (26.12-0x from nemesis_repo): break test 0 FAIL; real login as a second user without the config:
+  mango, swaybg and its waybar up, the config created at login.
+
 ### Files Modified
 - `usr/bin/kiro-mango-session`
 - `CLAUDE.md`, `README.md`, `CHANGELOG.md`
