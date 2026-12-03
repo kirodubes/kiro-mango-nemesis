@@ -3,6 +3,20 @@
 All notable changes to **kiro-mango** are documented here.
 Format: one dated entry per day (`YYYY.MM.DD`), newest first.
 
+## 2026.12.03
+
+### What Changed
+- New testing twin `kiro-mango-nemesis` (opt-in, not on any ISO), cloned with full history from
+  production `74deed8`. First change: a user without the edition's config (made before it was installed, or a
+  deleted folder) gets it at login; before, mango then runs on /etc/mango/config.conf and the autostart script is missing.
+
+### Technical Details
+- `usr/bin/kiro-mango-session` calls `kiro-seed-config .config/mango .config/waybar/config-mango.jsonc` (kiro-system-files, guarded) before `exec mango`.
+
+### Files Modified
+- `usr/bin/kiro-mango-session`
+- `CLAUDE.md`, `README.md`, `CHANGELOG.md`
+
 ## 2026.12.02
 
 ### Mango starts without the red error bar again

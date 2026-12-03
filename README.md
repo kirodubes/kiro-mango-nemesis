@@ -1,5 +1,7 @@
 # kiro-mango
 
+> **Testing twin** of [kiro-mango](https://github.com/kirodubes/kiro-mango): installs instead of it (`provides`/`conflicts`) to test changes before they reach the released edition. Not for daily use.
+
 The **animated tiling edition** of Kiro — mangowc, a smooth-animated wlroots compositor in the Kiro
 Wayland line (sibling to [kiro-hyprland](https://github.com/kirodubes/kiro-hyprland)).
 
