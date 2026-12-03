@@ -45,6 +45,11 @@
   super + F8              File manager
   super + F9              Virt-manager
   super + F10             Spotify
+  super + shift + F       File manager
+  super + shift + B       Browser (Firefox)
+  super + shift + N       Editor (Sublime Text)
+  super + ctrl + A        Volume control
+  super + ctrl + shift + A  AI agent (claude in your terminal)
   super + F11             Rofi drun
   super + F12             Rofi drun
 
@@ -81,6 +86,9 @@
   XF86AudioRaiseVolume    Volume up
   XF86AudioLowerVolume    Volume down
   XF86AudioMute           Mute
+  alt + XF86AudioRaiseVolume  Volume up 1%
+  alt + XF86AudioLowerVolume  Volume down 1%
+  XF86AudioMicMute        Mic mute
   XF86AudioPlay           Play / pause
   XF86AudioNext           Next track
   XF86AudioPrev           Previous track
@@ -111,6 +119,8 @@
   super + X               Logout menu
   super + shift + X       Power menu
   super + ctrl + S        Show keybindings
+  super + K               Show keybindings
+  super + ctrl + L        Lock screen (hyprlock)
   super + shift + R       Reload mango config
   super + shift + M       Quit mango
   ctrl + alt + K          Logout menu

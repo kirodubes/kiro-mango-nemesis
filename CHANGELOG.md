@@ -6,6 +6,11 @@ Format: one dated entry per day (`YYYY.MM.DD`), newest first.
 ## 2026.12.03
 
 ### What Changed
+- **The new ohmychadwm keys** (MASTER_TODO P2 "Wayland keybindings", added in the twin first): 8 (super+shift+M is quit here) new binds:
+  super+shift+F/B/N/M files, browser, editor, spotify; super+ctrl+A volume control; super+ctrl+shift+A AI agent
+  (`claude` in alacritty); super+ctrl+L lock through hypridle; alt+volume keys 1%; XF86AudioMicMute. Only where free,
+  never overwriting. `keybindings.txt` updated. Tested: `mango -p` passes (no key conflicts; a deliberately conflicting copy is caught). wtype key presses do not reach
+  mango's bindings at all (an existing bind did not fire either), so real presses are still to do by hand.
 - New testing twin `kiro-mango-nemesis` (opt-in, not on any ISO), cloned with full history from
   production `74deed8`. First change: a user without the edition's config (made before it was installed, or a
   deleted folder) gets it at login; before, mango then runs on /etc/mango/config.conf and the autostart script is missing.
