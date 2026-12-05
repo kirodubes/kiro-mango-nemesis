@@ -3,6 +3,17 @@
 All notable changes to **kiro-mango** are documented here.
 Format: one dated entry per day (`YYYY.MM.DD`), newest first.
 
+## 2026.12.05
+
+### What Changed
+- **The keyboard layout picked in the installer is used.** Before, the edition always started on US + Belgian (`us,be`), so a user who picked e.g. Belgian or German in Calamares typed US until Alt+Shift. mango's workspace keys already worked on AZERTY (tested on picard), so only the layout changes.
+
+### Technical Details
+- `kiro-mango-session` replaces the untouched shipped `xkb_rules_layout=us,be` line in `~/.config/mango/config.conf` with `XKBLAYOUT` (+ `xkb_rules_variant`) from `/etc/vconsole.conf`. A changed line is kept; no stamp; no-op on the live ISO.
+
+### Files Modified
+- `usr/bin/kiro-mango-session`
+
 ## 2026.12.03
 
 ### What Changed

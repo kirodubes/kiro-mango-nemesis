@@ -7,7 +7,7 @@ tested here first (Erik, 2026-12-03: a `-nemesis` twin for every tiling WM). **H
 until Erik promotes all KiroTux ISOs at once, after considerable testing.
 
 **Sync production → twin before every flow:** `git fetch production && git merge production/main` (remote
-`production` = `~/KIRO/kiro-mango`). **Differs from production:** `usr/bin/kiro-mango-session` calls `kiro-seed-config .config/mango .config/waybar/config-mango.jsonc` (kiro-system-files, guarded) before `exec mango`. Study: Kiro-HQ
+`production` = `~/KIRO/kiro-mango`). **Differs from production:** `usr/bin/kiro-mango-session` calls `kiro-seed-config .config/mango .config/waybar/config-mango.jsonc` (kiro-system-files, guarded) before `exec mango`. Also (2026-12-05): the session writes the installer keyboard layout (`/etc/vconsole.conf`) into `config.conf`. Study: Kiro-HQ
 `STUDIES/TWM-CONFIG-FOLDER-STUDY.md`; test plan `Kirotux/TWM-TWINS-TESTPLAN.md`. **Break test** every round:
 `~/.bin/kirotux-break-test.sh --host <box-ip> kiro-mango-nemesis`.
 
