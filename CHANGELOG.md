@@ -19,7 +19,7 @@ Format: one dated entry per day (`YYYY.MM.DD`), newest first.
 
 ### Files Modified
 - `usr/bin/kiro-mango-session`, `etc/skel/.config/mango/config.conf`, `etc/skel/.config/mango/rofi/` (new: `launcher2.rasi`, `colors.rasi` from kiro-leftwm), `etc/skel/.config/waybar/config-mango.jsonc`
-- , 
+- `etc/skel/.config/mango/config.conf`, `etc/skel/.config/mango/keybindings.txt`
 
 ## 2026.12.03
 
