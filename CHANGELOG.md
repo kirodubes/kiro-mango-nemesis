@@ -7,12 +7,13 @@ Format: one dated entry per day (`YYYY.MM.DD`), newest first.
 
 ### What Changed
 - **The keyboard layout picked in the installer is used.** Before, the edition always started on US + Belgian (`us,be`), so a user who picked e.g. Belgian or German in Calamares typed US until Alt+Shift. mango's workspace keys already worked on AZERTY (tested on picard), so only the layout changes.
+- **App menu: leftwm's** (Erik, same as labwc): Super+D, Super+Space and Super+F11/F12 open rofi with leftwm's `launcher2.rasi` look, and the bar gets an app-menu icon at top left (it had none) that opens the same menu.
 
 ### Technical Details
 - `kiro-mango-session` replaces the untouched shipped `xkb_rules_layout=us,be` line in `~/.config/mango/config.conf` with `XKBLAYOUT` (+ `xkb_rules_variant`) from `/etc/vconsole.conf`. A changed line is kept; no stamp; no-op on the live ISO.
 
 ### Files Modified
-- `usr/bin/kiro-mango-session`
+- `usr/bin/kiro-mango-session`, `etc/skel/.config/mango/config.conf`, `etc/skel/.config/mango/rofi/` (new: `launcher2.rasi`, `colors.rasi` from kiro-leftwm), `etc/skel/.config/waybar/config-mango.jsonc`
 
 ## 2026.12.03
 
