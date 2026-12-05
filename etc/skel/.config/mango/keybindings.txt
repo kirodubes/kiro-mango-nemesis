@@ -120,7 +120,7 @@
   super + shift + X       Power menu
   super + ctrl + S        Show keybindings
   super + K               Show keybindings
-  super + ctrl + L        Lock screen (hyprlock)
+  super + ctrl + L        Lock-screen wallpaper (archlinux-betterlockscreen)
   super + shift + R       Reload mango config
   super + shift + M       Quit mango
   ctrl + alt + K          Logout menu
