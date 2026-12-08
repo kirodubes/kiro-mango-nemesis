@@ -3,6 +3,26 @@
 All notable changes to **kiro-mango** are documented here.
 Format: one dated entry per day (`YYYY.MM.DD`), newest first.
 
+## 2026.12.08
+
+### What Changed
+- **Config folder created at login** when it is missing (a desktop installed after the user was made never got it from skel), through kiro-seed-config from kiro-system-files.
+- Keys from ohmychadwm; app menu with leftwm's rofi launcher and a bar icon.
+- Keyboard follows the layout picked in the installer; workspace keys work on Belgian AZERTY.
+- Super+Ctrl+L opens the lock-screen wallpaper picker; brightness keys limited to the backlight.
+
+### Technical Details
+- Promoted from the testing twin kiro-mango-nemesis (c995749): its tested files copied in, not merged, so the twin's docs and package name stay there.
+- Tested on the twin on picard and riker (logins as new and existing users, break test, ATT install test 2026-12-08).
+
+### Files Modified
+- `etc/skel/.config/mango/config.conf`
+- `etc/skel/.config/mango/keybindings.txt`
+- `etc/skel/.config/mango/rofi/colors.rasi`
+- `etc/skel/.config/mango/rofi/launcher2.rasi`
+- `etc/skel/.config/waybar/config-mango.jsonc`
+- `usr/bin/kiro-mango-session`
+
 ## 2026.12.02
 
 ### Mango starts without the red error bar again
